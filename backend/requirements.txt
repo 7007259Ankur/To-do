@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+strawberry-graphql[fastapi]
+sqlalchemy
+python-jose[cryptography]
+bcrypt
+python-multipart

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GraphQL Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Auth Section -->
+        <div id="auth-section" class="card">
+            <h2 id="auth-title">Login</h2>
+            <form id="auth-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" id="auth-submit">Login</button>
+            </form>
+            <p id="auth-toggle">Don't have an account? <a href="#" id="toggle-link">Register here</a></p>
+        </div>
+
+        <!-- Todo Section (Hidden by default) -->
+        <div id="todo-section" class="card hidden">
+            <div class="header">
+                <h2>Welcome, <span id="user-display">User</span>!</h2>
+                <button id="logout-btn" class="secondary">Logout</button>
+            </div>
+            
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" required>
+                <button type="submit">Add Todo</button>
+            </form>
+
+            <ul id="todo-list">
+                <!-- Todos will be injected here -->
+            </ul>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
